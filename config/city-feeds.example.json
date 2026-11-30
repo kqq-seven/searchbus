@@ -1,0 +1,8 @@
+{
+  "320100": {
+    "name": "南京实时公交数据源示例",
+    "aliases": ["南京市", "南京"],
+    "arrivalUrl": "https://provider.example.com/arrivals?line={routeName}&direction={endStop}&stop={stopName}",
+    "headers": { "Authorization": "Bearer replace-with-provider-token" }
+  }
+}

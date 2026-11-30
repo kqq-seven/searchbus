@@ -1,0 +1,11 @@
+{
+  "name": "warm-transit-live",
+  "version": "2.0.0",
+  "private": true,
+  "description": "基于真实城市、公交线路与授权实时车辆源的适老公交应用",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check apizero.js && node --check app.js"
+  },
+  "engines": { "node": ">=20" }
+}

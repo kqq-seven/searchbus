@@ -1,0 +1,10 @@
+{
+  "name": "暖行公交",
+  "short_name": "暖行公交",
+  "description": "按当前位置查询本市公交和车辆实时位置",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffaf5",
+  "theme_color": "#e96408",
+  "lang": "zh-CN"
+}

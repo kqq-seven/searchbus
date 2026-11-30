@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#fffaf5" />
+    <meta name="description" content="银发极简公交查询助手" />
+    <title>暖行公交</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="phone-speaker" aria-hidden="true"></div>
+      <main id="app" aria-live="polite"></main>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <dialog id="family-dialog" class="family-dialog">
+      <form method="dialog">
+        <div class="dialog-handle" aria-hidden="true"></div>
+        <div class="dialog-heading">
+          <div class="dialog-icon">☎</div>
+          <div>
+            <p class="eyebrow">紧急联系</p>
+            <h2>呼叫家人</h2>
+          </div>
+        </div>
+        <a class="contact-row" href="tel:13800138000">
+          <span class="avatar">李</span>
+          <span><strong>女儿 · 小李</strong><small>138 0013 8000</small></span>
+          <span class="phone-icon">☎</span>
+        </a>
+        <a class="contact-row" href="tel:13900139000">
+          <span class="avatar avatar-blue">王</span>
+          <span><strong>儿子 · 小王</strong><small>139 0013 9000</small></span>
+          <span class="phone-icon">☎</span>
+        </a>
+        <button class="dialog-cancel" value="cancel">暂不呼叫</button>
+      </form>
+    </dialog>
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+# 忽略环境变量文件
+.env
+.env.local
+.env.*.local
+
+# 如果你用的是 Node.js，通常还会加上：
+node_modules/
+
+# 如果你用的是 Python：
+__pycache__/
+*.pyc
+
+
+# 忽略日志文件
+*.log
